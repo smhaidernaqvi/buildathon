@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+.whatsapp-bg {
+  background-color: #efeae2;
+  background-image: radial-gradient(#d8d0c5 1px, transparent 1px);
+  background-size: 18px 18px;
+}
